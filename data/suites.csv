@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","437","Удаление задачи","test","2026-12-29","passed","2026-12-29","","delete_task_test","",""
+"","212","Получение списка задач","test","2026-12-29","passed","2026-12-29","","get_tasks_test","",""
+"","487","Создание задачи","test","2026-12-29","passed","2026-12-29","","add_task_test","",""
+"","885","Редактирование задачи","test","2026-12-29","passed","2026-12-29","","edit_task_test","",""
+"","436","Создание задачи с названием с цифрами","test","2026-12-29","passed","2026-12-29","","nikonova_add_task_title_numbers_test","",""
