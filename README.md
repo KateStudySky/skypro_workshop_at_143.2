@@ -6,7 +6,7 @@
 
 ```bash
 git clone <ссылка-на-репозиторий>
-cd skypro_workshop_at_142.2
+cd skypro_workshop_at_143.2
 pip install -r requirements.txt
 ```
 
