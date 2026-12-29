@@ -25,3 +25,7 @@ def test_add():
 
     with allure.step("Проверить, что у задачи есть id"):
         assert response.json()["id"] is not None
+
+    with allure.step("Удалить задачу"):
+        task_id = response.json()["id"]
+        requests.delete(f"{BASE_URL}{task_id}")

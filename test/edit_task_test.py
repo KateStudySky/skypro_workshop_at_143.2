@@ -28,3 +28,7 @@ def test_edit():
         response = requests.get(f"{BASE_URL}{task_id}")
         assert response.status_code == 200
         assert response.json()["title"] == new_title
+
+    with allure.step("Удалить задачу"):
+        task_id = response.json()["id"]
+        requests.delete(f"{BASE_URL}{task_id}")
